@@ -1,5 +1,6 @@
 ## Possible Enhancements ##
 
+- Support ability to save as SQLite database files instead of JSON.
 - Ability to sort video files by parsing dates in file name that are not necessarily in alphabetic order. (I have some files MM-DD-YYYY-xxx.m2ts format)
 - Keyboard support for video / clip editing.
 - Ability re-order clips during generation of concatenated highlight video
